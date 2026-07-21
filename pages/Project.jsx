@@ -6,22 +6,41 @@ import { motion } from "framer-motion";
 
 const Project = () => {
   const projects = [
-    {
-      id: 1,
-      name: "Taskflow",
-      description: "AI Saas web Application",
-      subtitle: "Subtitle of Project 1",
-      img: "/images/task-2.png",
-      link: "https://github.com/balaji-gokul-shapan/ai-saas-product-management",
-    },
-    {
-      id: 2,
-      name: "Applify",
-      description: "HR Dashboard UI",
-      subtitle: "Subtitle of Project 2",
-      img: "/images/task-1.png",
-      link: "https://github.com/balaji-gokul-shapan/UI-Dashboard",
-    },
+  {
+    id: 1,
+    name: "Taskflow",
+    icons: [
+      "https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/nextdotjs/default.svg",
+      "https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/tailwind-css/default.svg",
+      "https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/redux/default.svg",
+      "https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/authdotjs/default.svg",
+      "https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/openai/default.svg",
+      "https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/nodejs/default.svg",
+      "https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/mongodb/default.svg",
+      "https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/expressdotjs/default.svg",
+    ],
+    description:
+      "A modern AI-powered SaaS project management platform that helps teams organize tasks, track progress, collaborate in real time, and improve productivity with intelligent automation and AI-driven insights.",
+    subtitle:
+      "Next.js • React • Tailwind CSS • Redux Toolkit • OAuth Authentication • OpenAI API • Responsive UI",
+    img: "/images/task-2.png",
+    link: "https://github.com/balaji-gokul-shapan/ai-saas-product-management",
+  },
+  {
+    id: 2,
+    name: "Applify",
+    icons: [
+      "https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/bootstrap/default.svg",
+      "https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/javascript/default.svg",
+      "https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/chartdotjs/default.svg",
+    ],
+    description:
+      "A responsive HR management dashboard featuring employee management, analytics, attendance tracking, payroll overview, recruitment workflow, and an intuitive user interface designed for administrators.",
+    subtitle:
+      "HTML5 • Bootstrap 5 • JavaScript (ES6+) • CSS3 • Responsive Design • Dashboard UI • Chart Integration, Chart JS",
+    img: "/images/task-1.png",
+    link: "https://github.com/balaji-gokul-shapan/UI-Dashboard",
+  },
   ];
 
   const containerVariants = {
@@ -99,10 +118,23 @@ const Project = () => {
                 <h3 className="text-h3 text-white font-medium">
                   {project.name}
                 </h3>
+                <div
+                  className="flex w-fit items-center -space-x-2 self-center sm:-space-x-2.5 md:self-start"
+                  aria-label={`${project.name} technologies`}
+                >
+                  {project.icons.map((icon, iconIndex) => (
+                    <div
+                      key={icon}
+                      className="grid size-7 shrink-0 place-items-center overflow-hidden rounded-full border border-white bg-white p-1 shadow-sm sm:size-9 sm:border-2 sm:p-1.5 md:size-10 md:p-2 lg:size-11"
+                      style={{ zIndex: 4 - iconIndex }}
+                    >
+                      <img src={icon} alt="" className="size-full object-contain" />
+                    </div>
+                  ))}
+                </div>
+                <h6 className="text-accent">{project.subtitle}</h6>
 
-                <p className="text-primary">{project.subtitle}</p>
-
-                <p className="text-gray-300">{project.description}</p>
+                <p className="text-gray-300 max-w-5xl mx-auto">{project.description}</p>
               </div>
             </Link>
           </motion.div>
