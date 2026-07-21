@@ -2,8 +2,7 @@ import TransitionLink from "./TransitionLink";
 import HandDrawnCircle from "../utilities/HandDrawnCircle";
 
 export default function Header() {
-  const CV_FILE_URL = "/Balaji_MK_CV.pdf";
-
+  const CV_FILE_URL = "/Balaji_MK_Resume.docx";
   return (
     <header className="glass-dark sticky container-responsive-xl z-dropdown my-2 rounded-2xl top-4">
       <nav className="w-full flex justify-between items-center py-6 mx-4">
@@ -14,7 +13,7 @@ export default function Header() {
           <li>
             <a
               href={CV_FILE_URL}
-              download="Balaji-MK-CV.pdf"
+              download="Balaji_MK_Resume.docx"
               aria-label="Download CV"
               className="hover:text-primary transition-colors  text-center underline-none"
             >

@@ -16,7 +16,7 @@ const Hero = () => {
   const GITHUB_URL = "https://github.com/balaji-gokul-shapan";
   const LINKEDIN_URL = "https://linkedin.com/balajimk99";
   const EMAIL_URL = "mailto:balajigokul.shapan@gmail.com";
-  const CV_FILE_URL = "/Balaji_MK_CV.pdf";
+  const CV_FILE_URL = "Balaji_MK_Resume.docx";
 
   const handleSubmit = (event) => {
     event.preventDefault();
