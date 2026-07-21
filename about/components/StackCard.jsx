@@ -13,8 +13,6 @@ const toolStackData = [
     title: "Design",
     items: [
       { heading: "Figma", description: "Product/UI design" },
-      { heading: "Affinity Photo", description: "Photo editing" },
-      { heading: "Adobe Illustrator", description: "Vector design" },
       { heading: "GSAP", description: "Motion design" },
       { heading: "Framer motion", description: "webstie animation design" },
     ],
@@ -23,21 +21,27 @@ const toolStackData = [
     id: 2,
     title: "Development",
     items: [
-      { heading: "HTML, CSS, JS", description: "Frontend development" },
-      { heading: "SCSS", description: "CSS framework" },
-      { heading: "Reactjs", description: "Frontend framework" },
-      { heading: "Next.js", description: "Frontend framework" },
-      { heading: "Tailwind css", description: "Hosting" },
+      { heading: "HTML5, CSS3", description: "Frontend development" },
+      { heading: "SCSS, Bootstrap", description: "CSS framework" },
+      { heading: "Jquery/Ajax", description: "JS Library" },
+      { heading: "React.Js, Next JS", description: "Frontend Web framework" },
+      { heading: "MUI, Shadcn, Tailwind CSS", description: "UI framework" },
+      { heading: "", description: "" },
       { heading: "Webflow", description: "No-code tool" },
+      { heading: "Vercel", description: "Hosting" },
+
+      {
+        heading: "React Redux, Zustand",
+        description: "State Management Libraries",
+      },
     ],
   },
   {
     id: 3,
-    title: "Sound Design",
+    title: "Other Tools",
     items: [
-      { heading: "FL Studio", description: "DAW" },
-      { heading: "Ableton Live", description: "Music production" },
-      { heading: "Audition", description: "Audio editing" },
+      { heading: "Git", description: "" },
+      { heading: "RESTs APIs", description: "" },
     ],
   },
 ];
@@ -62,7 +66,7 @@ const StackCard = () => {
           overwrite: "auto",
           onUpdate: () => {
             el.scrollLeft = proxy.x;
-          }
+          },
         });
       }
     }
@@ -119,7 +123,11 @@ const StackCard = () => {
               }}
             >
               {/* Category title */}
-              <h4 className="text-[var(--color-blue)] font-semibold !mb-8" style={{ fontSize: "var(--text-xl)" }}>{category.title}
+              <h4
+                className="text-[var(--color-blue)] font-semibold !mb-8"
+                style={{ fontSize: "var(--text-xl)" }}
+              >
+                {category.title}
               </h4>
 
               {/* Tools grid */}

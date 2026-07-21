@@ -2,9 +2,9 @@
 import React, { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { MoveRight, Plus } from "lucide-react";
-import FancyButton from "../utilities/icons/FancyButton";
-import GradientBorderButton from "../utilities/GradientBorderButton";
-import Link from "next/link";
+import TransitionLink from "../components/TransitionLink";
+
+const MotionTransitionLink = motion.create(TransitionLink);
 
 const ShowCase = () => {
   const [activeId, setActiveId] = useState(null);
@@ -96,7 +96,8 @@ const ShowCase = () => {
             Combining frontend expertise with a strong eye for design, I develop
             modern digital products that users love and businesses trust.
           </p>
-          <motion.button
+          <MotionTransitionLink
+            href="/about"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             whileHover={{
@@ -108,11 +109,11 @@ const ShowCase = () => {
               duration: 0.3,
               type: "spring",
             }}
-            className="!px-4 !py-4 flex flex-row items-center gap-4 rounded-full !bg-[var(--color-violet)] !font-normal !text-[1rem]"
+            className="!px-4 !py-4 flex flex-row items-center !text-[var(--color-blue)] gap-4 rounded-full !bg-[var(--color-violet)] !font-normal !text-[1rem]"
           >
-            About Me 
-          <MoveRight size={16} />
-          </motion.button>{" "}
+            About Me
+            <MoveRight size={16} />
+          </MotionTransitionLink>{" "}
         </motion.div>
 
         <motion.div

@@ -8,27 +8,27 @@ const carouselData = [
   {
     id: 1,
     productImg:
-      "https://images.unsplash.com/5/unsplash-kitsune-4.jpg?ixlib=rb-0.3.5&ixid=eyJhcHBfaWQiOjEyMDd9&s=bc01c83c3da0425e9baa6c7a9204af81",
+      "/images/project-1.png",
   },
   {
     id: 2,
     productImg:
-      "https://images.unsplash.com/5/unsplash-kitsune-4.jpg?ixlib=rb-0.3.5&ixid=eyJhcHBfaWQiOjEyMDd9&s=bc01c83c3da0425e9baa6c7a9204af81",
+      "/images/project-2.png",
   },
   {
     id: 3,
     productImg:
-      "https://images.unsplash.com/5/unsplash-kitsune-4.jpg?ixlib=rb-0.3.5&ixid=eyJhcHBfaWQiOjEyMDd9&s=bc01c83c3da0425e9baa6c7a9204af81",
+      "/images/project-3.png",
   },
   {
     id: 4,
     productImg:
-      "https://images.unsplash.com/5/unsplash-kitsune-4.jpg?ixlib=rb-0.3.5&ixid=eyJhcHBfaWQiOjEyMDd9&s=bc01c83c3da0425e9baa6c7a9204af81",
+      "/images/project-4.png",
   },
   {
     id: 5,
     productImg:
-      "https://images.unsplash.com/5/unsplash-kitsune-4.jpg?ixlib=rb-0.3.5&ixid=eyJhcHBfaWQiOjEyMDd9&s=bc01c83c3da0425e9baa6c7a9204af81",
+      "/images/project-5.png",
   },
 ];
 
@@ -91,10 +91,10 @@ export default function Carousel() {
               key={index}
               className={`
                 relative overflow-hidden rounded-2xl shrink-0
-                w-[220px] h-[300px]
-                sm:w-[260px] sm:h-[360px]
-                md:w-[320px] md:h-[420px]
-                lg:w-[420px] lg:h-[500px]
+                w-[420px] h-[300px]
+                sm:w-[520px] sm:h-[360px]
+                md:w-[640px] md:h-[420px]
+                lg:w-[860px] lg:h-[500px]
                 ${index % 2 === 0
                   ? "rotate-3 md:rotate-6 lg:rotate-12"
                   : "-rotate-3 md:-rotate-6 lg:-rotate-12"}

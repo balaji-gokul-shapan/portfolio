@@ -1,9 +1,10 @@
 "use client";
 import { motion } from "framer-motion";
-import React, { useState } from "react";
+import React from "react";
 import { AnimatedLines } from "./AnimatedLines";
 import CircularBadge from "@/app/utilities/CircularBadge";
 import StackCard from "../components/StackCard";
+import EducationCard from "../components/EducationCard";
 const Devstack = () => {
   const stack = [
     {
@@ -18,13 +19,12 @@ const Devstack = () => {
     { id: 3, title: "", className: "#edd9f2" },
     {
       id: 4,
-      title: "Favorites",
+      title: "Academic Profile ",
       className: "#bbe6ac",
-      count: 5,
+      count: 3,
       isPopup: true,
-      popupTitle: "Favorites",
-      popupContent:
-        "Figma for design, VS Code as my editor, Git for version control, Vercel for deployments, and TypeScript for type-safe development.",
+      popupTitle: "Academic Profile ",
+      popupContent: <EducationCard/>
     },
     { id: 5, title: "", className: "#eceef3" },
     { id: 6, title: "", className: "#f5c3b4" },

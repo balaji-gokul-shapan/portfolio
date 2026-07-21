@@ -104,7 +104,7 @@ export default function StackCarousel() {
           >
             {/* Top Icon */}
             <div
-              className={`flex items-center justify-center h-[100px] w-[100px] relative bottom-18 mb-12 rounded-full ${
+              className={`flex items-center justify-center h-[100px] w-[100px] aspect-square relative bottom-18 mb-12 rounded-full ${
                 index % 2 === 0 ? item.className : ""
               }`}
             >
@@ -130,7 +130,7 @@ export default function StackCarousel() {
 
             {/* Bottom Icon */}
             <div
-              className={`flex items-center justify-center h-[100px] w-[100px] relative top-18 mt-12 rounded-full ${
+              className={`flex items-center justify-center h-[100px] w-[100px] aspect-square relative top-18 mt-12 rounded-full ${
                 index % 2 !== 0 ? item.className : ""
               }`}
             >

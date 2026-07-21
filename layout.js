@@ -4,8 +4,8 @@ import Footer from "./components/Footer";
 import PageTransitionOverlay from "./components/PageTransitionOverlay";
 
 export const metadata = {
-  title: "My Portfolio",
-  description: "Welcome to my portfolio",
+  title: "Balaji MK's Portfolio",
+  description: "Frontend Developer",
 };
 
 export default function RootLayout({ children }) {

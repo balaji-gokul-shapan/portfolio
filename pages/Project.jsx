@@ -8,35 +8,19 @@ const Project = () => {
   const projects = [
     {
       id: 1,
-      name: "Project 1",
-      description: "Description of Project 1",
+      name: "Taskflow",
+      description: "AI Saas web Application",
       subtitle: "Subtitle of Project 1",
-      img: "https://images.unsplash.com/5/unsplash-kitsune-4.jpg?ixlib=rb-0.3.5&ixid=eyJhcHBfaWQiOjEyMDd9&s=bc01c83c3da0425e9baa6c7a9204af81",
-      link: "https://github.com",
+      img: "/images/task-2.png",
+      link: "https://github.com/balaji-gokul-shapan/ai-saas-product-management",
     },
     {
       id: 2,
-      name: "Project 2",
-      description: "Description of Project 2",
+      name: "Applify",
+      description: "HR Dashboard UI",
       subtitle: "Subtitle of Project 2",
-      img: "https://images.unsplash.com/5/unsplash-kitsune-4.jpg?ixlib=rb-0.3.5&ixid=eyJhcHBfaWQiOjEyMDd9&s=bc01c83c3da0425e9baa6c7a9204af81",
-      link: "https://github.com",
-    },
-    {
-      id: 3,
-      name: "Project 3",
-      description: "Description of Project 3",
-      subtitle: "Subtitle of Project 3",
-      img: "https://images.unsplash.com/5/unsplash-kitsune-4.jpg?ixlib=rb-0.3.5&ixid=eyJhcHBfaWQiOjEyMDd9&s=bc01c83c3da0425e9baa6c7a9204af81",
-      link: "https://github.com",
-    },
-    {
-      id: 4,
-      name: "Project 4",
-      description: "Description of Project 4",
-      subtitle: "Subtitle of Project 4",
-      img: "https://images.unsplash.com/5/unsplash-kitsune-4.jpg?ixlib=rb-0.3.5&ixid=eyJhcHBfaWQiOjEyMDd9&s=bc01c83c3da0425e9baa6c7a9204af81",
-      link: "https://github.com",
+      img: "/images/task-1.png",
+      link: "https://github.com/balaji-gokul-shapan/UI-Dashboard",
     },
   ];
 
@@ -106,8 +90,8 @@ const Project = () => {
                   src={project.img}
                   alt={project.name}
                   fill
-                  sizes="(max-width: 768px) 100vw, 50vw"
-                  className="object-cover transition-transform duration-700 group-hover:scale-110"
+                  sizes="(max-width: 768px) 140vw, 70vw"
+                  className="object-fill transition-transform duration-700 group-hover:scale-110"
                 />
               </div>
 
